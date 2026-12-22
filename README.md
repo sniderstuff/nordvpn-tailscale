@@ -6,15 +6,20 @@ Download NordVPN CLI
 wget https://repo.nordvpn.com/deb/nordvpn/debian/pool/main/n/nordvpn-release/nordvpn-release_1.0.0_all.deb
 ```
 
-Install the repo
+Install
 
 ```bash
 sudo dpkg -i nordvpn-release_1.0.0_all.deb
 sudo apt update
+sudo apt install nordvpn
 ```
+Note: for NordVPN CLI only do ```sudo apt install --no-install-recommends nordvpn```
 
-Install NordVPN without GUI
+Allow Tailscale traffic 
 
 ```bash
-sudo apt install --no-install-recommends nordvpn
+nordvpn allowlist add subnet 100.64.0.0/10
+nordvpn allowlist add subnet 192.200.0.0/24
+nordvpn allowlist add port 41641 protocol UDP
+nordvpn set lan-discovery enable
 ```
