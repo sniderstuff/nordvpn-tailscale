@@ -1,6 +1,6 @@
 # nordvpn-tailscale
 
-Download NordVPN CLI 
+Download NordVPN
 
 ```bash
 wget https://repo.nordvpn.com/deb/nordvpn/debian/pool/main/n/nordvpn-release/nordvpn-release_1.0.0_all.deb
